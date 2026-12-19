@@ -1,0 +1,41 @@
+
+#start {
+ position:absolute;
+ inset:0;
+ z-index:10;
+ display:block;
+ overflow-y:auto;
+ background:#080d18;
+ color:white;
+ font-family:Arial,sans-serif;
+}
+.topbar {
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ padding:18px 15px;
+ background:#101827;
+ border-bottom:1px solid #554078;
+}
+.brand {font-size:19px;font-weight:900;color:#d6b2ff}
+.nav {display:flex;gap:14px;justify-content:center;padding:14px;font-size:12px;color:#ddd}
+.hero {
+ min-height:420px;
+ padding:65px 20px 35px;
+ text-align:center;
+ background:linear-gradient(180deg,#151329aa,#090d18),url('https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=1000') center/cover;
+}
+.hero h1 {font-size:34px;color:#e6c9ff;text-shadow:0 0 18px #853cff}
+.hero p {color:#ddd;line-height:1.6}
+.play {
+ background:linear-gradient(90deg,#7134ad,#a64ee8);
+ border:1px solid #d7aaff;
+ padding:17px 35px;
+ font-weight:bold;
+ margin-top:18px;
+}
+.classes {padding:20px;text-align:center}
+.classgrid {display:grid;grid-template-columns:repeat(3,1fr);gap:9px}
+.classcard {background:#182238;border:1px solid #57437c;border-radius:12px;padding:15px 5px}
+.classcard b {color:#e2c3ff}
+.footer {padding:25px;text-align:center;color:#999;font-size:12px}
